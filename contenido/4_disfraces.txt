@@ -1,0 +1,140 @@
+@@ papa-noel
+T: Traje de Papá Noel
+F: costume du père Noël en feutrine ou polaire
+A: MamieMinette
+N: 3
+Q: Papás y abuelos
+K: Fieltro o polar
+E: 38
+P: 20480 20481 20484
+M:
+- Fieltro o polar rojo
+- Lana blanca peluda para el ribete (hecho con tejedora de cordón o “tricotín”) y un pompón
+- Un corchete de presión
+PAT: Patrón de revista japonesa. {tuto_p10.jpg} {tuto_p11.jpg}
+S:
+- Calca el patrón y recorta las tres piezas.
+- Colócalas sobre la tela doblada, con los bordes marcados “milieu” (centro) en el doblez, y prende. {tuto_p12.jpg}
+- Corta y quita los alfileres. {tuto_p13.jpg}
+- Gorro: dóblalo derecho con derecho y cose. {tuto_p15.jpg}
+- Dale la vuelta, pon el pompón en la punta y el ribete alrededor. {tuto_p16.jpg}
+- Pantalón: superpón las piezas derecho con derecho y cose delante (el lado más bajo). Detrás cose solo 1 cm desde abajo y dobla el resto en V para la cola. Junta las dos costuras y cose la entrepierna. {tuto_p17.jpg}
+- Abrigo: dóblalo por los hombros, cose costados y bajomangas, pon el corchete atrás y cose los ribetes al bajo y al escote. {tuto_p18.jpg}
+
+@@ duende
+T: Traje de duende (o de enanito)
+F: costume de lutin (ou nain de Blanche Neige)
+A: MamieMinette
+N: 3
+Q: Niños
+K: Fieltro o polar
+E: 39
+P: 20640 20641 20642 20643 20644
+I: A partir del traje de los siete enanitos de una revista japonesa; para duende usa verdes y rojo.
+M:
+- Fieltro o polar de dos verdes y rojo
+- Cinta o tira de fieltro para el cinturón, un cascabel, un corchete
+PAT: Para un gorro más puntiagudo usa el del “Traje de Papá Noel”, sin ribete y con cascabel. {tuto_c62.jpg} {tuto_c63.jpg} {tuto_c64.jpg}
+S:
+- Calca los patrones y préndelos sobre la tela doblada. {tuto_c65.jpg} {tuto_c66.jpg} {tuto_c67.jpg}
+- Corta las piezas. {tuto_c68.jpg}
+- Gorro: cose atrás, dale la vuelta y pon el cascabel.
+- Túnica: frunce ligeramente las sisas con un hilván y cose los costados. {tuto_c69.jpg}
+- Pon el cinturón cosido o pegado, con una hebilla de fieltro 6 mm más ancha, hueca por el centro. {tuto_c70.jpg} {tuto_c71.jpg}
+- Cose el corchete arriba en la espalda. {tuto_c72.jpg}
+- Cuello: un círculo de fieltro abierto hasta el centro, con un hueco del tamaño del escote (puedes dentarlo). {tuto_c73.jpg}
+- Pantalón: superpón las dos piezas, corta en la marca y cose el delantero hasta el corte. {tuto_c74.jpg}
+- Cose el dobladillo alto de la espalda y el centro trasero, metiendo la punta de un tirante. Haz igual con la otra pieza. Cose el dobladillo alto delantero. {tuto_c75.jpg} {tuto_c77.jpg}
+- Del revés, con las costuras centrales alineadas, cose los dos lados. {tuto_c78.jpg}
+- Dale la vuelta y cose los tirantes delante. {tuto_c79.jpg}
+C:
+- Si lo haces en tela, añade 5 mm al bajo del pantalón para el dobladillo.
+
+@@ vestido-mama-noel
+T: Vestido de Mamá Noel
+F: robe de mère Noël en tissu et ruban
+A: MamieMinette
+N: 2
+Q: Cualquier talla (medidas orientativas)
+K: Tela y cinta, sin patrón
+E: 40
+P: 20809 20810 20811
+M:
+- Rectángulo de tela de unos 21 × 4 cm
+- Cinta: 21 cm para el bajo, contorno + 2 cm para la cintura, unos 14 cm para tirantes
+- Velcro
+S:
+- Corta el rectángulo. {tuto_r10.jpg}
+- Por el revés, marca un dobladillo de 7 mm abajo. {tuto_r11.jpg}
+- Hilvana la cinta por el derecho abajo, dejando ver 2-3 mm de tela. {tuto_r13.jpg}
+- Cose la cinta todo a lo largo. {tuto_r14.jpg}
+- Cose la espalda a 5 mm, unos 1,3 cm desde abajo, y fija el dobladillo de la abertura. {tuto_r15.jpg}
+- Sobrehíla y frunce la parte de arriba a la medida. {tuto_r16.jpg}
+- Hilvana la cinta de cintura, algo más alta que la tela y sobrando 1 cm por lado; mete los extremos y pespuntea. {tuto_r17.jpg}
+- Dobla en V la cinta de 14 cm y fija la punta. {tuto_r18.jpg}
+- Cose la V detrás de la cintura y cada tirante a un lado de la espalda. {tuto_r19.jpg}
+- Cierra con velcro. {tuto_r20.jpg}
+C:
+- Lleva debajo una blusita blanca.
+- Lazo de oreja: cierra 6 cm de cinta en anillo, cose el centro, rodéalo de hilo, mete un hilo elástico por detrás, anuda y pon cola en las puntas.
+
+@@ mini-duende
+T: Mini duende (talla bebé)
+F: tenue de mini Lutin (taille bébé)
+A: MamieMinette
+N: 2
+Q: Bebés
+K: Fieltro, polar u otra tela que no se deshilache
+E: 41
+P: 20824 20825
+M:
+- Tela en colores navideños, cascabel o pompón
+PAT: {tuto_m19.jpg}
+S:
+- Peto: como el tutorial “Peto” (capítulo de bebés). Si es de tela, añade dobladillo en toda la parte alta y cóselo antes de montar.
+- Capa: como la del “Conjunto de invierno”, con unos mm más abajo y en la curva delantera para poder dentarla.
+- Gorro: un sector de círculo de unos 4,5 cm de radio y 7,2 cm de ancho abajo (pruébalo antes de cortar). Dóblalo derecho con derecho, cose atrás, dale la vuelta y pon un cascabel.
+G: {tuto_m21.jpg} {tuto_m22.jpg}
+
+@@ duendecilla
+T: Traje de duendecilla
+F: costume de lutine (taille fillette)
+A: MamieMinette
+N: 2
+Q: Niñas
+K: Fieltro o polar
+E: 42
+P: 20827
+M:
+- Fieltro o polar navideño, cinta, corchete, cascabel o pompón
+PAT: {tuto_l10.jpg}
+S:
+## Vestido
+- Calca, prende y corta.
+- Dobla por los hombros derecho con derecho y cose los costados.
+- Cose una cinta como cinturón a 1,5 cm del bajo.
+- Agranda un poco el patrón del cuello, córtalo, dentea el borde y pégalo o cóselo al vestido.
+- Cose el corchete atrás.
+## Gorro
+- Usa el patrón del gorro de Papá Noel, decora abajo, cierra con una costura y pon un cascabel o pompón.
+G: {tuto_l11.jpg}
+C:
+- La autora añade unos mm al cuello para dentarlo con más facilidad.
+
+@@ mama-noel-polar
+T: Traje de Mamá Noel de polar
+F: tenue de mère Noël en polaire ou feutrine
+A: MamieMinette
+N: 2
+Q: Mamás
+K: Polar o fieltro
+E: 43
+P: 20861 20827
+I: Se hace con la versión adulta del vestido con cuello del “Traje de duendecilla”.
+M:
+- Polar, ribete de lana blanca, dos trozos de cinta, pompón y lazo
+PAT: El patrón de adulto aparece junto al infantil. {tuto_l10.jpg}
+S:
+- Monta el vestido como el de duendecilla.
+- Borda el bajo con un ribete de lana peluda y adorna el delantero con dos cintas, estilo “muñeca rusa”.
+- Gorro: el de Papá Noel con la punta más fina, doblada y fijada abajo con un lazo y un pompón; un botón de acebo delante. {mare_n10.jpg} {mare_n11.jpg}

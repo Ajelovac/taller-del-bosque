@@ -1,0 +1,455 @@
+@@ banador-mama
+T: Traje de baño para mamá (y niñas)
+F: maillot de bain pour maman
+A: MamieMinette
+N: 1
+Q: Mamás y niñas
+K: Cintas y elástico, cosido a mano
+E: 0
+P: 16746 16810 16811 16812
+I: El bañador de Wendy Dale: con cinta y un elástico de volante, sin patrón.
+M:
+- 2 trozos de unos 6-7 cm de cinta de 10 mm de ancho
+- 1 trozo de unos 30 cm de cinta de 3 mm de ancho
+- 1 trozo de unos 9 cm de elástico con volante (17-20 mm de ancho total)
+- Hilo a juego, aguja y tijeras
+- Pasacintas o aguja lanera (opcional)
+S:
+- Cose el elástico para cerrar la faldita. {tuto_m10.jpg} {tuto_m11.jpg}
+- Ajusta el largo de la cinta de la entrepierna, dejando unos 5 mm de dobladillo en cada extremo. {tuto_m12.jpg}
+- Cose esta cinta con unas puntadas al elástico, en el centro delantero y en el centro de la espalda. {tuto_m13.jpg}
+- Para la parte de arriba, toma el otro trozo de cinta ancha. Dobla un extremo hacia el centro, pasándolo unos 5 mm del medio, y fíjalo con unas puntadas en el centro del pecho. {tuto_m14.jpg}
+- Haz lo mismo con el otro lado (con su pequeño dobladillo), frunciendo la costura. El ancho de la banda debe ser igual al del pecho. {tuto_m15.jpg}
+- Tapa las puntadas del centro con un lazo, enrollando varias veces el hilo antes de anudarlo por detrás, o con una cuenta o un botón. {tuto_m16.jpg}
+- Pasa la cinta fina por las dos “presillas” que se han formado a cada lado de la banda. Con un pasacintas es más fácil. {tuto_m17.jpg}
+G: {maillo17.jpg} {maillo18.jpg} {tuto_m18.jpg}
+C:
+- Se puede anudar detrás del cuello o en mitad de la espalda.
+- El ancho de la cinta de la entrepierna se elige según el cuerpo del muñeco.
+
+@@ falda-cinta
+T: Falda fácil de cinta con alambre
+F: jupe facile en ruban laitonné
+A: MamieMinette
+N: 2
+Q: Todas las tallas: bebés, niñas, mamás y abuelas (según el ancho de la cinta)
+K: Cinta, fruncido
+E: 1
+P: 18479 18480 18481 18483 18484 18485 18486
+I: Con la ayuda de la modelo Purdy Tailbury, una falda hecha con un retal de cinta.
+M:
+- Unos 22 cm de cinta con alambre de 4 cm de ancho
+- Aguja e hilo
+- Velcro (un trocito de 4 mm × 10 mm) o un corchete de presión muy pequeño
+- Para el lazo (opcional): cinta dorada y cola universal
+S:
+- Reúne el material. {tuto_j13.jpg}
+- Corta unos 22 cm de cinta y decide la forma: tableada o fruncida (aquí, fruncida). {tuto_j14.jpg} {tuto_j15.jpg}
+- Haz un dobladillo de 1 cm a cada lado y cóselo (punto zigzag o recto). {tuto_j16.jpg} {tuto_j17.jpg} {tuto_j18.jpg}
+- Pasa un hilo por arriba y frunce hasta tener el contorno de cintura (medido bajo los brazos) + 7 mm. Reparte bien los frunces y fíjalos con una costura al borde. {tuto_j19.jpg} {tuto_j20.jpg}
+- Elige el cierre: hay 7 mm de solape, sirve un corchete mini o velcro. {tuto_j21.jpg}
+- Cose las dos caras del velcro arriba, en cada extremo: una por el derecho y otra por el revés. {tuto_j22.jpg}
+- ¡Falda terminada! {tuto_j23.jpg} {tuto_j24.jpg} {tuto_j25.jpg}
+- Para el lazo: anuda la cinta dorada, corta las puntas en forma de cola de golondrina, pon cola para que no se deshilachen y da unas puntadas para que no se deshaga. Cóselo detrás. {tuto_j26.jpg} {tuto_j27.jpg}
+G: {tuto_j28.jpg} {corsag10.jpg} {tuto_j29.jpg} {tuto_j30.jpg}
+C:
+- El cuerpo de la foto es una camisa de hombre: se quita la pajarita y se dobla el cuello.
+- Para un vestido de fiesta: omite el lazo, cose arriba una cinta de 1 cm y dos tirantes de la misma cinta.
+
+@@ vestido-baile
+T: Vestido de baile con cola
+F: robe de bal avec traine
+A: MamieMinette
+N: 3
+Q: Adulta pequeña, hermana mayor o abuela grande
+K: Tela brillante, patrón de revista japonesa (nº 9)
+E: 2
+P: 19415 19416 19417 19419 19422 19424 19425
+I: El vestido de Belinda Brighteyes, con cinco variantes de decoración.
+M:
+- Tela brillante que no se deshilache mucho
+- Papel de patrón o papel de calco, alfileres
+- Encaje, galón o cinta de organza para decorar; cinta para cerrar
+PAT: {tuto_r10.jpg} {tuto_r13.jpg} {tuto_r15.jpg} {tuto_r16.jpg}
+S:
+- Calca las dos piezas del patrón. Línea continua = cortar; puntos pequeños = coser; puntos grandes = doblez de la tela; flecha doble = sentido del hilo (vertical). {tuto_r14.jpg}
+- Prende las piezas con alfileres sobre la tela y córtalas. No hay dobladillos previstos ni abajo ni en el borde superior. {tuto_r18.jpg} {tuto_r19.jpg} {tuto_r20.jpg}
+- Frunce la parte de arriba de la falda hasta el ancho del cuerpo: pasa dos hileras de puntadas largas, una justo por encima y otra justo por debajo de la línea de costura. {tuto_r21.jpg}
+- Tira de los dos hilos a la vez y reparte los frunces. {tuto_r23.jpg}
+- Une derecho con derecho con tres alfileres: uno en cada extremo y otro en el centro. {tuto_r24.jpg}
+- Cose la unión (puedes sobrehilar las dos telas juntas). Después abate la costura y pespuntea por el derecho: hacia arriba sobre el cuerpo o, si la tela es gruesa, hacia abajo sobre la falda. {tuto_r25.jpg}
+- Cose los dobladillos de la espalda, uniendo las dos puntas de abajo en un largo que depende de la cola de tu muñeco. {tuto_r26.jpg}
+- Decora el bajo con encaje, galón o cinta con flores o perlas. {tuto_r27.jpg}
+- Adorna la parte superior: fija el centro del galón en el centro delantero y sus extremos en la espalda. {tuto_r28.jpg} {tuto_r29.jpg}
+- Cierra con dos trozos de cinta, uno cosido a cada lado de la abertura (un corchete molestaba por la cola).
+G: {tuto_r30.jpg} {tuto_r31.jpg}
+C:
+- Si la tela se deshilacha, sobrehíla el bajo.
+- Se le pueden coser perlas aquí y allá para que brille más.
+
+@@ chaqueta-papa
+T: Chaqueta exprés para papá
+F: veste express en feutrine pour papa
+A: MamieMinette
+N: 1
+Q: Adulto de talla pequeña
+K: Fieltro o polar
+E: 3
+P: 19581 19582 19585
+I: La chaqueta de Peter Brighteyes: se hace en menos de 5 minutos.
+M:
+- Fieltro, polar u otra tela que no se deshilache
+- Tijeras buenas, alfileres, hilo
+PAT: {tuto_v10.jpg}
+S:
+- Calca y recorta el patrón. Préndelo sobre la tela doblada (la línea de puntos grandes va sobre el doblez). {tuto_v11.jpg}
+- Corta siguiendo el borde del papel: es lo más delicado. {tuto_v12.jpg}
+- Dobla los dos delanteros sobre la espalda, derecho con derecho, haciendo coincidir las “lengüetas”. Haz las dos costuras. {tuto_v13.jpg}
+- Dale la vuelta, pónsela al muñeco y listo. {tuto_v14.jpg}
+C:
+- Para personajes más grandes, agranda el patrón; para que cierre más, ensancha la curva de los delanteros.
+- Variante para mamá: añade 2 mm en el centro de la espalda y amplía la curva delantera. A la izquierda el patrón original, a la derecha el modificado. {tuto_v18.jpg} {tuto_v16.jpg} {tuto_v17.jpg}
+- Admite broches de perlas, botones de fantasía o una rosita pegada.
+
+@@ chaqueta-mama
+T: Chaqueta de polar para mamá
+F: veste polaire pour maman
+A: MamieMinette
+N: 1
+Q: Mamás (y Mamá Noel)
+K: Polar
+E: 4
+P: 20741 20773
+M:
+- Polar, alfileres, hilo
+- Adornos a elegir: botones, lentejuelas, lazos
+PAT: El patrón no es muy simétrico: puedes retocar un poco la tela ya cortada. {tuto_v10.jpg}
+S:
+- Calca el patrón, préndelo sobre el polar y corta por el borde. {tuto_v11.jpg}
+- Quita los alfileres y el papel y dobla los dos delanteros sobre la espalda, derecho con derecho. {tuto_v15.jpg}
+- Cose los dos costados (línea de puntitos del patrón). {tuto_v13.jpg}
+- Dale la vuelta: chaqueta terminada. {tuto_v14.jpg}
+G: {tuto_v16.jpg}
+C:
+- Versión Mamá Noel: dos hojas de acebo de fieltro verde oscuro cosidas a pespunte por el centro (hace de nervio) y una bolita roja como baya.
+- ¡Retoques pequeños! Si no, te quedará un bolero mini.
+
+@@ pantalon
+T: Pantalón básico de tela
+F: pantalon en tissu
+A: MamieMinette
+N: 3
+Q: Adultos (también sirve de base para otros pantalones)
+K: Tela, patrón japonés
+E: 5
+P: 21610 21612 21613 21627
+I: El pantalón azul de Glenn, el lobo. Un patrón básico del armario Sylvanian.
+M:
+- Tela fina, alfileres, hilo
+- Un trozo de elástico (o velcro, o tirantes)
+PAT: Las autoras recomiendan subir la cintura medio centímetro largo, porque en el patrón queda muy baja. {tuto_p10.jpg}
+S:
+- Calca y recorta el patrón, préndelo sobre la tela doblada y corta: tendrás dos piezas simétricas. Haz primero el dobladillo del bajo de las dos piernas. {glen_111.jpg} {tuto_p11.jpg}
+- Une las dos piezas con la costura delantera y haz el dobladillo de la cintura. {tuto_p12.jpg}
+- Cose el tiro trasero hasta la marca. Haz coincidir las costuras delantera y trasera y sujeta con un alfiler. {tuto_p13.jpg}
+- Cose la entrepierna. {tuto_p14.jpg}
+- Abertura para la cola: dobla y pespuntea los bordes hacia dentro formando una V, y cose arriba un elástico que pase por encima de la cola. {tuto_p15.jpg}
+- Si no tiene cola (lobo, panda): dobla los bordes rectos y pespuntea, dejando la abertura borde con borde. {tuto_p16.jpg}
+C:
+- Conviene sobrehilar todos los bordes (en las fotos no se ve hecho).
+- En vez de elástico se pueden poner dos tirantes de elástico o tela.
+- No cortes por fuera del papel: con 3-4 mm de más, el pantalón queda grande y ancho.
+
+@@ frac
+T: Frac (chaqueta de cola larga)
+F: veste queue de pie en feutrine
+A: MamieMinette
+N: 2
+Q: Papás (modelo: ratón escritor)
+K: Fieltro y cola textil
+E: 6
+P: 22312 22316 22319 22512
+M:
+- Fieltro, papel de patrón, alfileres
+- Cola textil de buena calidad
+- Uno o varios botones
+PAT: Calcado de la revista japonesa nº 9 sobre papel milimetrado. {tuto_r10.jpg}
+S:
+- Pasa el patrón a papel fino y colócalo con las líneas de centro sobre el doblez del fieltro. {tuto_r11.jpg}
+- Corta las dos capas: obtienes la chaqueta y el cuello. {tuto_r12.jpg}
+- Pega el cuello alrededor del escote. {tuto_r13.jpg}
+- Deja secar bien la cola antes de seguir. {tuto_r14.jpg}
+- Dobla la chaqueta por la línea de hombros, derecho con derecho (cuello dentro), y prende los lados borde con borde. {tuto_r15.jpg}
+- Cose costados y bajo las mangas (línea de puntos) y haz un cortecito en diagonal en el ángulo de las costuras. {tuto_r16.jpg}
+- Dale la vuelta y cose el botón donde marca la cruz. {tuto_r17.jpg}
+G: {tuto_r18.jpg} {tuto_r19.jpg}
+C:
+- Es muy larga; puedes acortarla un poco.
+- El cuello también se puede coser con punto de festón o puntadas invisibles.
+
+@@ chaleco
+T: Chaleco con solapas y trabilla
+F: gilet sans manche avec encolure à revers et martingale
+A: MamieMinette
+N: 2
+Q: Papás
+K: Fieltro
+E: 7
+P: 22700
+M:
+- Fieltro, alfileres, hilo
+- Botoncitos o perlas
+PAT: Patrón de revista japonesa modificado por la autora. {patron10.jpg}
+S:
+- Calca, prende las dos piezas y córtalas por el borde del papel.
+- Cose los costados.
+- Fija la trabilla arriba de la abertura de la espalda, centrada, cosiendo un botoncito en cada círculo marcado en el patrón.
+- Fija del mismo modo las puntas de las solapas. {famill11.jpg} {famill12.jpg}
+
+@@ chales-punto
+T: Chales de punto con broche
+F: châles en tricot pour maman et mamie
+A: MamieMinette
+N: 2
+Q: Mamás, abuelas y niñas
+K: Punto (agujas nº 2)
+E: 8 23
+R: 23 Chal de punto para niña
+P: 11037
+I: Se cierran con un broche y se meten por la cabeza.
+M:
+- Lana de bebé fina y agujas nº 2
+- Un broche pequeño
+- Aguja lanera
+S:
+## Para mamá (punto jersey)
+- Monta 55 puntos y teje 2 vueltas.
+- Vuelta siguiente: cierra 7 puntos al principio. La otra: cierra 8 al principio y teje juntos los 2 últimos.
+- En todas las vueltas siguientes, teje juntos los 2 primeros y los 2 últimos puntos.
+- Cuando queden 7 puntos, haz disminuciones dobles (3 primeros juntos y 3 últimos juntos). Quedan 3: téjelos juntos.
+- Remata, esconde las hebras y une las dos puntas del chal cosiendo el broche. {chales10.jpg}
+## Para abuela
+- Igual, con 49 puntos: cierra primero 6, y luego 7 + 1 al final. Haz las disminuciones dobles cuando queden 11 puntos (dos vueltas) y teje juntos los 3 últimos.
+## Para niña
+- Igual, con 43 puntos: cierra primero 5, y luego 6 + 1 al final. Empieza las disminuciones dobles cuando queden 15 puntos. {ronde_13.jpg}
+C:
+- Si prefieres anudarlo en vez de usar broche, monta 4 puntos más y cierra 2 más en las primeras disminuciones.
+- Ancho: suma o resta 2 puntos. Altura: empieza las disminuciones dobles cuando queden 19, 15, 11 o 7 puntos.
+
+@@ cuello-tubo
+T: Cuello tubular (snood)
+F: snood en tricot
+A: MamieMinette
+N: 1
+Q: Adultos, niños y bebés
+K: Punto, elástico 1×1 (agujas nº 2)
+E: 9 24
+R: 24 Cuello tubular para niños
+P: 11038 32934
+M:
+- Restos de lana de bebé, agujas nº 2, aguja lanera
+S:
+## Adulto
+- Monta 39 puntos y teje 10 vueltas en elástico 1×1. Cierra.
+- Cose los dos extremos en todo el alto, esconde las hebras, dale la vuelta y pásalo por la cabeza. {snoods10.jpg}
+## Niño
+- Monta 35 puntos y teje de 6 a 8 vueltas. Termina igual.
+## Bebé
+- Monta 23 puntos y teje 4 vueltas en elástico 1×1.
+- Cierra todos los puntos tejiéndolos como se presentan, cose atrás y esconde las hebras. {snood_10.jpg}
+
+@@ capa-noche
+T: Capa de noche
+F: cape de soirée en tricot
+A: MamieMinette
+N: 2
+Q: Adultas
+K: Punto con hilo peludo y lúrex (agujas nº 2)
+E: 10
+P: 19732
+M:
+- Hilo fino tipo angora + un hilo de lúrex, tejidos juntos
+- Agujas nº 2, ganchillo, aguja lanera
+S:
+- Monta 40 puntos con los dos hilos. {tuto_t10.jpg}
+- Teje 2 vueltas en punto bobo.
+- Sigue en punto jersey con borde de punto bobo: por el derecho, todo del derecho; por el revés, 2 del derecho, 36 del revés, 2 del derecho.
+- En la 9ª vuelta de jersey (11ª en total), por el derecho: 2 del derecho, los 36 centrales de dos en dos juntos, 2 del derecho.
+- Termina en punto bobo sobre los 22 puntos (2 vueltas) y cierra en la siguiente.
+- Esconde las hebras y pon un cierre en el cuello: aquí, dos cadenetas de ganchillo de 8 puntos para hacer un lazo.
+
+@@ capa-toca-abuela
+T: Conjunto de capa y toca para la abuela
+F: cape et toque en tricot pour mamie
+A: MamieMinette
+N: 3
+Q: Abuelas grandes, hermanas mayores o mamás pequeñas (la toca, solo con orejas pequeñas)
+K: Punto (agujas nº 2)
+E: 11 13
+R: 13 Capa de punto en talla grande
+P: 19798 19801
+M:
+- Lana de bebé y agujas nº 2
+- Un corchete de presión y un botón
+S:
+## Toca {ensemb10.jpg}
+- Monta 27 puntos y teje 3 cm en punto bobo.
+- Sigue en punto jersey: 4 vueltas empezando por el derecho.
+- 5ª vuelta: disminuciones dobles en toda la vuelta (*desliza 1 punto, teje juntos los 2 siguientes y pasa el deslizado por encima*). Quedan 9 puntos.
+- 6ª vuelta: del revés. 7ª vuelta: otra vez disminuciones dobles. Quedan 3 puntos.
+- Corta dejando 20 cm, pasa la hebra por los 3 puntos, frunce y cose para cerrar. Dobla hacia el derecho la banda de punto bobo como vuelta.
+## Capa con tapeta de botonadura
+- Monta 28 puntos y teje 5 vueltas en punto bobo.
+- 6ª vuelta (por el revés): cierra los 3 primeros puntos, teje 3 del derecho, sigue del revés haciendo un aumento en cada uno de los 19 puntos siguientes y termina con 3 del derecho.
+- Sigue con los 44 puntos: por el derecho, todo del derecho; por el revés, 3 del derecho, 38 del revés, 3 del derecho.
+- A unos 2,5 cm de alto total, teje 4 vueltas en punto bobo y cierra flojo.
+- Esconde las hebras. Cose medio corchete bajo la tapeta y el otro medio al otro lado del cuello; cose el botón encima (mejor antes de poner el corchete).
+C:
+- Talla grande: añade 4 vueltas de jersey y de 1 a 3 puntos al montar.
+- Variante: cambia el punto bobo por punto de arroz.
+- Las capas son más fáciles de poner (¡y de tejer!) que las chaquetas. Con punto, mejor corchetes que velcro.
+
+@@ poncho
+T: Poncho con cinturón
+F: poncho en tricot
+A: MamieMinette
+N: 3
+Q: Mamás (modelo: Barbara Dale, oveja)
+K: Punto (agujas nº 2)
+E: 12
+P: 20003
+M:
+- Lana de bebé, agujas nº 2, ganchillo
+S:
+- Monta 24 puntos, teje 2 vueltas en punto bobo y sigue en jersey con 2 puntos de borde en bobo (por el revés: 2 del derecho al principio y al final, el resto del revés). {poncho10.jpg}
+- 5ª vuelta de jersey (derecho): dos calados. Teje 5, haz una hebra, 2 juntos; sigue; cuando queden 7, 2 juntos, haz una hebra y teje los 5 últimos.
+- 11ª vuelta de jersey: teje 7, cierra 7 y termina la vuelta (escote).
+- 12ª vuelta: teje 10, monta 7 puntos y teje los 7 últimos (vuelves a tener 24).
+- 17ª vuelta: otros dos calados, como en la 5ª.
+- Teje 4 vueltas más de jersey, una del derecho por el revés y cierra en la siguiente. {poncho11.jpg}
+- Esconde las hebras, haz una cadeneta de ganchillo de unos 50 puntos y pásala por los calados como cinturón.
+C:
+- Los bordes en punto bobo evitan que la labor se enrolle.
+
+@@ jersey-v
+T: Jersey sin mangas con cuello de pico
+F: pull en tricot sans manche et encolure en V
+A: MamieMinette
+N: 3
+Q: Papás (Edouard Mulberry)
+K: Punto (agujas nº 2)
+E: 14
+P: 21581
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+- Un corchete de presión
+S:
+- Monta 18 puntos, teje 2 vueltas en elástico 1×1 y sigue en jersey (vueltas impares del derecho, pares del revés), 4 vueltas. {tuto_l10.jpg}
+- Vueltas 7 y 8: cierra 2 puntos al principio.
+- Vuelta 9: el trabajo se divide en dos. Teje juntos los 2 primeros, teje 5 y deja los otros 7 en espera.
+- Vueltas 10 a 13: teje juntos los 2 primeros puntos y termina la vuelta.
+- Vueltas 14 a 20: teje los 3 puntos restantes.
+- Vuelta 21: teje los 3 y monta 6 puntos a continuación. Vueltas 22 a 28: teje los 9 puntos.
+- Vuelta 29: aumenta 1 punto a la derecha. Vuelta 30: 2 primeros juntos. 31: aumenta 1. 32: 2 primeros juntos. 33: aumenta 2. 34: 2 primeros juntos.
+- Vuelta 35: teje los 10 puntos. 36: 2 primeros juntos. 37: teje los 9.
+- Vueltas 38 y 39 en elástico 1×1 y cierra en la siguiente.
+- Recupera los 7 puntos en espera y teje el otro lado en simetría. {tuto_l11.jpg}
+- Esconde las hebras, cose los costados, borda escote y sisas a punto de festón y cose el corchete atrás.
+C:
+- El festón imita un canalé, cierra un poco el escote, ensancha los hombros y evita que se enrolle.
+- Para que abulte menos atrás, la autora sugiere montar solo 2 puntos en lugar de 6 (vuelta 21).
+
+@@ chaqueta-punto
+T: Chaqueta larga de dos rectángulos
+F: veste facile en tricot pour maman (faite de 2 rectangles)
+A: MamieMinette
+N: 1
+Q: Mamás (ideal para principiantes)
+K: Punto jersey (agujas nº 2)
+E: 15
+P: 22062
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+- Un trocito de cinta
+S:
+- Monta 28 puntos, teje 10 vueltas en jersey y cierra en la 11ª. Teje un segundo rectángulo igual (miden 8,5 × 2,3 cm). {ensemb10.jpg}
+- Dobla un rectángulo por la mitad (será el hombro) y une espalda y delantero 2 cm desde abajo, por un lado.
+- Haz lo mismo con el otro: tienes dos medias chaquetas.
+- Cose el centro de la espalda uniendo dos bordes libres. Para una ardilla, cose solo de 1 cm largo a 2 cm desde abajo y deja abertura para la cola.
+- Si quieres cerrarla, pasa una cinta por las dos puntas delanteras y anúdala.
+C:
+- El cuello chal se forma solo porque el punto jersey se enrolla.
+- El gorro campana que hace conjunto está en el capítulo de accesorios.
+
+@@ vestido-punto
+T: Vestido de punto
+F: robe en tricot pour petites adultes
+A: MamieMinette
+N: 3
+Q: Niñas, adultas pequeñas y hermanas mayores
+K: Punto, de abajo arriba en una pieza (agujas nº 2)
+E: 16
+P: 22113 22114
+M:
+- Lana de bebé, agujas nº 2
+- Un trocito de velcro
+S:
+- Monta 48 puntos, teje 2 vueltas en punto bobo y 8 en jersey. {tricot13.jpg}
+- Vuelta 11: empieza el elástico 1×1 tejiendo los puntos de dos en dos (quedan 24). Teje 2 vueltas más en elástico.
+- Vuelta 14 (en elástico): divide en tres partes (media espalda, delantero, media espalda). Empieza por media espalda con 6 puntos y deja el resto en espera.
+- Vuelta 15: sigue en jersey. Vueltas 17 y 19: aumenta 1 punto a un punto del borde, por el lado del centro (quedan 8).
+- Vuelta 20-21: cierra 3 puntos del lado exterior (escote). Vuelta 21-22: cierra los 5 restantes (hombro).
+- Delantero: recupera 12 puntos, aumenta a ambos lados, cierra los 6 centrales y luego 5 a cada lado por separado.
+- Recupera los últimos 6 puntos y teje la otra media espalda igual. {tricot11.jpg} {tricot12.jpg}
+- Cose los hombros y el centro de la espalda 1,5 cm desde abajo. Cose el velcro: una parte sobresaliendo y la otra al borde, por el revés.
+- Decora a tu gusto.
+G: {tricot14.jpg}
+C:
+- Para más largo, añade de 2 a 4 vueltas de jersey a la falda.
+- La autora opina que los vestidos de punto quedan algo gruesos para estos muñecos.
+
+@@ camisa
+T: Camisa para hombre o mujer
+F: chemise homme ou femme
+A: zazou14
+N: 2
+Q: Adultos
+K: Tela
+E: 17
+P: 23012 22680
+M:
+- Tela (una pieza delantera y dos traseras), hilo
+- Un cierre para la espalda y un adorno
+PAT: {chemis11.jpg} {chemis12.jpg}
+S:
+- Corta las piezas: un delantero y dos espaldas. {img_0410.jpg}
+- Cose los hombros derecho con derecho (A con A+ del patrón rojo), a 5 mm. {img_0411.jpg} {img_0412.jpg}
+- Haz un dobladillo de 3-5 mm en el escote. {img_0413.jpg}
+- Cuello: corta un rectángulo de 5 × 2 cm, dobladíllalo como en la foto, dóblalo por la mitad y cóselo a lo largo. {img_0414.jpg}
+- Dobla la camisa para hallar el centro y cose el cuello a la misma distancia a cada lado, a unos 3 mm. {img_0415.jpg}
+- Haz dobladillo alrededor de toda la camisa, incluida la abertura de la espalda. {img_0416.jpg}
+- Cose derecho con derecho a 1 cm para formar las mangas. {img_0417.jpg} {img_0418.jpg} {img_0419.jpg}
+- Cose el cierre atrás y decora.
+C:
+- Haz dobladillo (o pon cola textil) en los bordes para que la tela no se deshilache.
+
+@@ chal-tela
+T: Chal de tela con encaje
+F: châle en tissu bordé de dentelle
+A: MamieMinette
+N: 1
+Q: Mamás y abuelas
+K: Tela y encaje
+E: 18
+P: 23282 23283
+M:
+- Tela, encaje, hilo de hilvanar
+- Un botoncito e hilo elástico
+PAT: {tuto_c19.jpg} {tuto_c20.jpg}
+S:
+- Dibuja el contorno añadiendo 0,5 cm arriba y corta. {tuto_c21.jpg}
+- Hilvana el dobladillo de 0,5 cm arriba y el encaje sobre los otros dos lados, por el derecho. {tuto_c22.jpg}
+- Pespuntea todo alrededor (con triple zigzag se une y sobrehíla a la vez) y quita el hilván. {tuto_c23.jpg}
+- Une las dos puntas con un botoncito: pasa una sola vez un hilo elástico por cada agujero y anúdalo debajo. {tuto_c24.jpg}
+C:
+- La revista propone barnizar el borde y poner un corchete, pero el barniz no dio buen resultado.

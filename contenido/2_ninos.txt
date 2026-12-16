@@ -1,0 +1,174 @@
+@@ capa-capucha
+T: Capa de polar con capucha
+F: cape avec capuche en polaire ou feutrine
+A: MamieMinette
+N: 2
+Q: Bebés y niños
+K: Polar o fieltro
+E: 19 33 34
+R: 33 Capa con capucha para bebé
+P: 20235 20236 20238 20240 20241 22353
+I: Tutorial muy detallado, con 21 fotos: la capa de Fay Furbanks.
+M:
+- Polar, fieltro u otra tela que no se deshilache
+- 20 cm de cinta fina
+- Papel de calco, alfileres, aguja e hilo
+PAT: Patrón japonés con la escala anotada por la autora. {tuto_c10.jpg}
+S:
+- Calca las piezas del patrón y recórtalas. {tuto_c11.jpg} {tuto_c12.jpg}
+- Dobla la tela en vertical (doblez a la izquierda). {tuto_c13.jpg} {tuto_c14.jpg}
+- Coloca las piezas con el centro de la espalda sobre el doblez y prende las dos capas. {tuto_c15.jpg} {tuto_c16.jpg}
+- Corta las dos capas. {tuto_c17.jpg} {tuto_c18.jpg}
+- Quita los alfileres: tienes tres piezas. En el esquema, los bordes del mismo color se cosen juntos. {tuto_c19.jpg} {tuto_c20.jpg} {tuto_c21.jpg}
+- Capucha (línea roja): une las dos piezas delantero/capucha derecho con derecho, con puntadas pequeñas muy cerca del borde. {tuto_c22.jpg}
+- Abre los dos delanteros y coloca la pieza de la espalda bajo la capucha (revés con revés de la capucha). Cose el escote (líneas marrón y verde). {tuto_c23.jpg} {tuto_c24.jpg} {tuto_c26.jpg}
+- Cose los costados, por el revés (líneas rosa y violeta). {tuto_c27.jpg} {tuto_c25.jpg}
+- Fija el centro de la cinta con puntadas minúsculas al final de la costura central de la capucha y anúdala por delante. {tuto_c28.jpg} {tuto_c29.jpg} {tuto_c30.jpg}
+C:
+- Personalízala con perlas como falsos botones, falsos bolsillos o un borde de “piel”.
+- En otro tamaño y con encaje en la capucha, la autora la adaptó para un patito. {vateme12.jpg}
+
+@@ vestido-galon
+T: Vestido con falda fruncida y tirantes de galón
+F: robe avec corsage et bretelles en galon
+A: MamieMinette
+N: 2
+Q: Niñas (modelo: Evie)
+K: Tela y elástico de fantasía
+E: 20
+P: 21349
+M:
+- Rectángulo de tela de 4 × 16 cm
+- Elástico de fantasía: cintura (contorno + 2 cm) y dos tirantes
+- Corchete o velcro; una rosa y un lazo
+S:
+- Sobrehíla todo el contorno del rectángulo y cose un dobladillo de unos 7 mm abajo. {une_ro17.jpg}
+- Cierra la parte baja de la espalda un centímetro escaso, a 5 mm del borde, y fija los dobladillos de la abertura con un pespunte a 2 mm.
+- Pasa dos hilos de fruncir por arriba y frunce hasta el contorno de cintura.
+- Cintura: dobladillo de 7 mm en cada extremo del elástico. Cóselo a la falda repartiendo los frunces, dejando que sobresalga 5 mm por un lado.
+- Cose el cierre: una parte detrás del trozo que sobresale y la otra encima del otro extremo.
+- Tirantes: mide sobre el muñeco con la falda puesta y añade 1 cm delante y 1 cm detrás. Cóselos juntos en el centro delantero y a 2 mm de cada borde de la abertura trasera.
+- La rosa y el lazo decoran y esconden las puntadas.
+
+@@ vestido-chino
+T: Vestido chino
+F: robe chinoise
+A: MamieMinette
+N: 3
+Q: Niñas (modelo: Clarisse, panda)
+K: Tela, cinta de raso y cola textil
+E: 21
+P: 21691 21692 21696
+I: De la revista japonesa nº 10, para el Año Nuevo chino.
+M:
+- Tela, cinta de raso negra de 3 mm, cola textil
+- Velcro y 3 botoncitos negros
+PAT: El vestido es el patrón trazado en rojo; los otros dos son la túnica y el pantalón. {tuto_r11.jpg} {tuto_r14.jpg}
+S:
+- El vestido es una sola pieza: el borde recto va sobre el doblez de la tela. {tuto_r10.jpg} {tuto_r12.jpg}
+- Cose el dobladillo de las sisas.
+- Pega la cinta de 3 mm alrededor del escote, por el derecho, y otro trozo en el hombro.
+- Cose los costados y pega cinta a lo largo del bajo.
+- Haz los dobladillos de la espalda y cose el velcro.
+- Cose tres botoncitos sobre la cinta del hombro. {tuto_r13.jpg}
+C:
+- Pegar la cinta es más fácil que hilvanar una cinta de 1 cm a caballo sobre el borde, y evita que la tela se deshilache.
+
+@@ conjunto-chino
+T: Conjunto chino (túnica y pantalón)
+F: tenue chinoise (haut + pantalon)
+A: MamieMinette
+N: 3
+Q: Niños (modelo: Kane, panda)
+K: Tela y cinta
+E: 22
+P: 21739 21691 21696
+I: No tiene tutorial propio: el pantalón se monta como el “Pantalón básico” y la túnica como el “Vestido chino”.
+PAT: {tuto_r11.jpg} {tuto_r14.jpg}
+S:
+- Corta túnica y pantalón con los patrones japoneses.
+- Sobrehíla todas las piezas.
+- Monta el pantalón como el pantalón básico y la túnica como el vestido chino. {bamboo10.jpg}
+- En lugar de pegar, cose las cintas en el escote, el bajo de la túnica y el hombro. {bamboo11.jpg}
+
+@@ conjunto-turquesa
+T: Abrigo y gorro turquesa para niño
+F: petit ensemble en tricot, veste et bonnet, pour garçon
+A: MamieMinette
+N: 3
+Q: Niños
+K: Punto (agujas nº 2)
+E: 25
+P: 16008 16009
+M:
+- Lana de bebé, agujas nº 2
+- Botoncitos y un trozo de velcro
+S:
+## Gorro {tricot13.jpg}
+- Monta 32 puntos y teje 2,2 cm en elástico 1×1.
+- Reparte 16 disminuciones (1 del derecho, 3 juntos del revés…) y, dos vueltas después, 8 más.
+- Sigue con 8 puntos en elástico unos 3 cm, teje de dos en dos durante dos vueltas y cierra los 2 últimos.
+- Cose y añade un mini pompón: enrolla el hilo en un dedo, pasa una hebra por las lazadas, haz un doble nudo fuerte, corta las lazadas e iguala (sin cortar la hebra de sujeción).
+## Abrigo: espalda {tricot14.jpg}
+- Monta 18 puntos. Teje 2 vueltas en punto bobo y 6 en jersey.
+- Aumenta 1 punto a cada lado cada dos vueltas, 3 veces (24 puntos).
+- A 3 cm de alto total, cierra los 8 puntos centrales.
+## Delanteros
+- Sigue con un lado (deja el otro en espera): teje 4 vueltas, aumenta 6 puntos del lado del escote y teje 2 vueltas sobre 14.
+- Disminuye 1 punto del lado de la manga cada dos vueltas, 3 veces.
+- Teje los 11 puntos 6 vueltas en jersey y 2 en bobo; cierra.
+- Teje el otro delantero en simetría con los 8 puntos en espera.
+## Acabados
+- Cose los costados, los botones delante y el velcro para cerrar.
+
+@@ conjunto-rosa-candy
+T: Capa y cinta de pelo rosa
+F: petit ensemble en tricot, cape et bandeau pour fillette
+A: MamieMinette
+N: 3
+Q: Niñas grandes
+K: Punto (agujas nº 2)
+E: 26
+P: 16221 16222 16223
+M:
+- Lana de bebé, agujas nº 2, un cierre a elegir
+S:
+## Cinta de pelo {ensemb12.jpg}
+- Monta 29 puntos, teje 4 vueltas en elástico 1×1 y cierra flojo, tejiendo los puntos como se presentan.
+- Cose y esconde las hebras.
+## Capa {ensemb13.jpg}
+- Monta 41 puntos y teje 2 vueltas en punto bobo.
+- Sigue en jersey con 2 puntos de borde en bobo a cada lado.
+- “DD” (disminución doble) = 2 juntos del derecho, 1 del derecho, deslizar 1, 1 del derecho y pasar el deslizado por encima.
+- Vuelta 7: 9 der, DD, 13 der, DD, 9 der.
+- Vuelta 9: 8 der, DD, 11 der, DD, 8 der.
+- Vuelta 11: 7 der, DD, 9 der, DD, 7 der.
+- Vuelta 13: 6 der, DD, 7 der, DD, 6 der.
+- Vuelta 15: 4 der, 2 juntos, 4 der, DD, 4 der, 2 juntos, 4 der.
+- Las 3 vueltas siguientes, todo del derecho (punto bobo). Cierra en la vuelta 19, esconde las hebras y pon el cierre.
+
+@@ vestido-japones
+T: Vestido japonés de cuadrados y rectángulos
+F: robe en carrés et rectangles (modèle japonais)
+A: MamieMinette
+N: 3
+Q: Niñas (también adultas, cambiando medidas)
+K: Tela, cosido a mano
+E: 27
+P: 32272 32273
+I: Nació como un “reto de costura” del foro.
+M:
+- Tela, papel cuadriculado, lápiz
+- Velcro y dos trozos de elástico de fantasía (3 cm cada uno, ya terminados)
+PAT: Además de las piezas del esquema hay dos cinturillas laterales de 2 × 2 cm. {dafi_c11.jpg} {dafi_c12.jpg}
+S:
+- Pasa el patrón a papel cuadriculado y elige la tela.
+- Dibuja las piezas por el revés y córtalas. {dafi_c13.jpg} {dafi_c14.jpg}
+- Une los costados con el delantero y las espaldas, prolongando las costuras con los dobladillos de las sisas. Cose el dobladillo del bajo. {dafi_c15.jpg} {dafi_c16.jpg} {dafi_c17.jpg}
+- Laterales (2 cm de ancho): frunce a 3 mm del borde hasta dejar 1 cm. Dobla los lados de las cinturillas hacia el centro, por el revés.
+- Cose cada cinturilla derecho con derecho a 5 mm y dale la vuelta. Para no abultar, no dobles por detrás: recorta 5 mm, sobrehíla y fija con puntadas invisibles. {dafi_c18.jpg} {dafi_c19.jpg} {dafi_c20.jpg} {dafi_c21.jpg}
+- Tabla delantera: hay que pasar de 5 cm a 2 cm. Dobla derecho con derecho, traza una paralela al doblez a 1,5 cm (de 1 a 2,2 cm desde arriba) y cose. Aplasta el pliegue centrado sobre la costura y fíjalo arriba. {dafi_c22.jpg}
+- Espaldas: dobladillos de 1 cm, aprovechando para coser el velcro, y frunce arriba hasta el ancho del muñeco. {dafi_c23.jpg} {dafi_c24.jpg}
+- Tirantes/cuello: dos trozos de elástico, un poco doblados en los extremos, cosidos a cada lado del centro delantero y detrás sobre el fruncido. {dafi_c25.jpg}
+C:
+- La autora dice que dobladillos de 0,5 cm arriba habrían quedado mejor.

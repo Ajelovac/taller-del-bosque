@@ -1,0 +1,143 @@
+@@ coronas
+T: Coronas de Adviento
+F: couronnes de l'avent
+A: MamieMinette
+N: 1
+Q: La puerta de casa
+K: Fieltro y polar
+E: 57
+P: 20371 20372 20376 20380 20398
+M:
+- Fieltro o polar en colores navideños
+- Cinta, cascabel, hilo metálico, botones o perlas
+PAT: Explicación de la revista japonesa que sirvió de inspiración. {tuto_c31.jpg}
+S:
+## Corona trenzada
+- Corta tres tiras de 1 cm × 12 cm y únelas por un extremo. {tuto_c32.jpg}
+- Trénzalas apretando. {tuto_c33.jpg}
+- Cierra en círculo de 5 cm de diámetro como máximo. {tuto_c34.jpg}
+- Cose un lazo sobre la unión y cuelga debajo un cascabel o miniatura. {tuto_c35.jpg}
+- Para animarla, enrolla hilo metálico alrededor. {tuto_c36.jpg}
+## Corona de flecos
+- Corta dos discos de 5 cm de fieltro verde oscuro con un hueco central de 1 cm. {tuto_c37.jpg}
+- Superponlos y cóselos a pespunte a 1 cm del borde exterior. {tuto_c38.jpg} {tuto_c39.jpg}
+- Haz flecos en las dos capas a ambos lados de la costura y despéinalos un poco. {tuto_c40.jpg}
+- Pon un lazo arriba y detrás un trozo de limpiapipas para colgarla. {tuto_c41.jpg}
+- Cose o pega 5 botones navideños. {tuto_c42.jpg} {tuto_c43.jpg}
+C:
+- Laca con purpurina o cola con purpurina quedan muy bien.
+- Variante brillante: la trenzada con lentejuelas y perlas en vez de cascabel. {tuto_c45.jpg}
+
+@@ calcetin
+T: Calcetín de Navidad
+F: chaussettes de Noël
+A: MamieMinette
+N: 1
+Q: La chimenea o la cama de los niños
+K: Tela
+E: 58
+P: 20428 20429 20432
+M:
+- Tela navideña, unos 3 cm de cinta fina
+PAT: {tuto_c46.jpg}
+S:
+- Dobla la tela derecho con derecho, prende el patrón y corta las dos capas.
+- Cose el contorno, dejando abierta la boca. {tuto_c47.jpg}
+- Dale la vuelta ayudándote con un lápiz con goma. {tuto_c48.jpg} {tuto_c49.jpg}
+- Haz el dobladillo de la boca. {tuto_c50.jpg}
+- Cóselo empezando por la costura de atrás. {tuto_c51.jpg}
+- Dobla la cinta en presilla, métela junto a la costura trasera y fíjala. {tuto_c52.jpg}
+G: {tuto_c53.jpg} {tuto_c54.jpg}
+
+@@ muneco-nieve
+T: Muñeco de nieve
+F: bonhomme de neige
+A: MamieMinette
+N: 1
+Q: Decoración
+K: Pompones y cola
+E: 59
+P: 20535 20536 20537 20850
+M:
+- 2 pompones blancos de distinto tamaño, cola
+- Fieltro o polar, cinta, 2 mini botones, una zanahoria de pasta de modelar, hilo y aguja
+S:
+- Pega el pompón pequeño sobre el grande. {tuto_b10.jpg} {tuto_b11.jpg}
+- Pega la cara: botones o perlas como ojos y la zanahoria. {tuto_b12.jpg}
+- Corta un cono de fieltro para el gorro. {tuto_b13.jpg}
+- Cose el gorro por detrás. {tuto_b14.jpg}
+- Haz la bufanda con cinta, fieltro o polar. {tuto_b15.jpg}
+- Sujeta el nudo y el bajo de la bufanda con gotas de cola, dejando hueco para una escobita. {tuto_b16.jpg}
+G: {tuto_b17.jpg} {bonsho10.jpg}
+C:
+- Con una presilla en el gorro sirven para colgar en el árbol.
+
+@@ ropa-cuna
+T: Ropa de cama para cunas
+F: literie pour berceaux en tissu et polaire
+A: MamieMinette
+N: 2
+Q: Cunas
+K: Polar, algodón, terciopelo de punto y bordado inglés
+E: 60
+P: 21837 21839 21840 21841 21861 21870
+M:
+- Polar blanco (colchón)
+- Algodón blanco (sábana) y tela suave (manta)
+- Tira de bordado inglés, cartulina para el patrón
+S:
+## Colchón
+- Corta un trozo de polar a la medida del fondo de la cuna. {tuto_l12.jpg} {tuto_l13.jpg}
+## Manta
+- Mide con el bebé acostado: la autora usa 6 cm de ancho × 4 de alto, mejor 4,5. {tuto_l27.jpg}
+- Patrón con 0,5 cm de costura (7 × 5,5 cm). Corta una pieza de algodón, otra de manta y algo más de 7 cm de encaje. {tuto_l26.jpg}
+- Coloca el encaje arriba de la manta, derechos a la vista, centrando el dibujo; cóselo a 2-3 mm o hilvánalo. Recorta lo que sobre. {tuto_l16.jpg} {tuto_l19.jpg}
+- Superpón la sábana derecho con derecho y prende. {tuto_l18.jpg}
+- Cose a 0,5 cm dejando abajo una abertura de 3-4 cm. {tuto_l20.jpg}
+- Dale la vuelta y saca las esquinas con un ganchillo. {tuto_l21.jpg} {tuto_l22.jpg}
+- Mete los bordes de la abertura y ciérrala con punto de sobrehilado. {tuto_l23.jpg} {points10.gif}
+- Para hacer la cama, dobla los lados por debajo. {tuto_l24.jpg} {tuto_l25.jpg}
+G: {tuto_l28.jpg}
+C:
+- El mejor momento para decorar es justo después de poner el encaje.
+- El mismo método sirve para un plaid, o sin encaje para una alfombra de juegos forrada de algodón.
+
+@@ nido
+T: Saquito “nido de ángel” para cuna
+F: nid d'ange en tricot pour berceau
+A: MamieMinette
+N: 1
+Q: Bebés en cunas pequeñas
+K: Punto (agujas nº 2)
+E: 61
+P: 11042
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+S:
+- Monta 12 puntos y teje algo más de 5 cm (casi 5,5) en punto bobo. {nids_d10.jpg}
+- Sigue en jersey repartiendo 4 aumentos en la primera vuelta.
+- Cierra cuando haya entre 3 y 3,5 cm de jersey.
+- Dobla por el cambio de punto, cose los dos lados y dale la vuelta.
+C:
+- Los aumentos dan holgura para meter al bebé. Puedes elegir qué cara queda fuera.
+
+@@ saco-dormir
+T: Saco de dormir para cama infantil
+F: sac de couchage en tricot (taille lit enfant)
+A: MamieMinette
+N: 2
+Q: Literas y camas de niño
+K: Punto (agujas nº 2)
+E: 62
+P: 14568 14569
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+- Cintas o botones para decorar
+S:
+- Monta 18 puntos y teje 9,5 cm en punto bobo. {tricot10.jpg}
+- Sigue en jersey repartiendo 7 aumentos en la primera vuelta.
+- Teje 5 cm en jersey, 4 vueltas en bobo y cierra en la siguiente. {tricot11.jpg}
+- Borda o decora la parte de jersey.
+- Dobla por el cambio de punto, derecho con derecho, cose los lados y dale la vuelta. {tricot12.jpg}
+C:
+- Si el personaje es gordito, haz algunos aumentos más para que el “colchón” quede plano.

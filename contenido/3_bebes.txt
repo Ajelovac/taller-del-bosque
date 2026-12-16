@@ -1,0 +1,193 @@
+@@ bermudas
+T: Bermudas de elástico
+F: bermuda en élastique à volant
+A: MamieMinette
+N: 1
+Q: Bebés
+K: Elástico con volante
+E: 28
+P: 17045 17046 17047
+I: El bermudas de Russel: de lo más fácil que hay.
+M:
+- Elástico con volante de 13-14 mm de alto
+- Hilo a juego, tijeras y dedal (opcional)
+- Hilo elástico de color para el lazo (opcional)
+S:
+- Corta el elástico: contorno de cintura + 1 cm. {bermud10.jpg} {bermud11.jpg}
+- Cose la espalda uniendo los extremos con unos pespuntes a 5 mm del borde. {bermud12.jpg}
+- Entrepierna: con la “faldita” del derecho y la costura atrás, da unas puntadas tomando delante y espalda, unos 3 mm de largo y a 1 mm como máximo del borde (si no, no habrá fondo). {bermud13.jpg} {bermud14.jpg} {bermud15.jpg}
+- Remata: ¡el bermudas ya está! {bermud16.jpg}
+- Adorno: con hilo elástico, sal por arriba en el centro delantero, haz un nudo y corta. {bermud17.jpg}
+C:
+- Para que el lacito no se deshilache, moja las puntas en cola y deja secar. {bermud18.jpg}
+
+@@ vestido-elastico
+T: Vestido de elástico para bebé
+F: robe en élastique à volant
+A: MamieMinette
+N: 1
+Q: Bebés (también bebés sentados)
+K: Elásticos con volante y encaje
+E: 29
+P: 17075 17076 17077 17078
+I: El vestido de Donna: tres costuras y listo.
+M:
+- Elástico con volante de 1,3-1,4 cm
+- Elástico con encaje de 1 cm
+- Hilo a juego, tijeras, dedal
+- Botón, perla o lacito (opcional)
+S:
+- Empieza como el bermudas: corta contorno de cintura + 1 cm y cose el centro de la espalda. {robe_d10.jpg} {robe_d11.jpg}
+- Canesú: mide el elástico de encaje sobre el muñeco antes de cortar. Cruza los dos extremos y fíjalos con unas puntadas. {robe_d12.jpg} {robe_d13.jpg} {robe_d14.jpg} {robe_d15.jpg}
+- Une las dos piezas con unas puntadas por delante. {robe_d16.jpg}
+- Decora: el botón mejor en el canesú, como un broche, para no marcar la tripita. {robe_d17.jpg}
+G: {robe_d18.jpg} {robe_d19.jpg}
+C:
+- Diadema de oreja: ensarta 12 cuentas pequeñas en hilo elástico, anuda, corta a 0,5 cm y pon cola en el nudo y las puntas.
+- Endurecer la punta del hilo con cola ayuda a ensartar.
+
+@@ invierno-capa-gorro
+T: Conjunto de invierno: capa y gorro
+F: tenue d'hiver: bonnet et cape en polaire
+A: MamieMinette
+N: 2
+Q: Todos los bebés (el gorro, ajustar a la cabeza y orejas)
+K: Polar o fieltro
+E: 30
+P: 19811 19814
+M:
+- Polar (o fieltro)
+- Una cinta y aguja
+PAT: El gorro está algo agrandado respecto al original. {tuto_t11.jpg} {tuto_t12.jpg}
+S:
+## Capa
+- Corta la tela siguiendo el patrón.
+- Pasa la cinta por una marca de fuera hacia dentro y sal por la otra de dentro hacia fuera. Se pone por la cabeza y se anuda.
+## Gorro
+- Corta dos veces la forma del gorro y una el rectángulo de los flecos.
+- Corta los flecos, enrolla el rectángulo y fija el “rollo” con unas puntadas en la base.
+- Sobre una pieza del gorro (derecho arriba) pon el pompón cabeza abajo, con la base sobresaliendo un poco por arriba. Coloca encima la otra pieza, con el revés hacia ti.
+- Cose por la línea de puntos, tomando bien todas las capas en la punta.
+- Dale la vuelta e iguala los flecos.
+
+@@ salopette
+T: Peto (salopette)
+F: salopette en polaire (ou autre)
+A: MamieMinette
+N: 2
+Q: Bebés
+K: Polar o tela
+E: 31
+P: 19856 19858 19875
+I: El peto verde de Russel, en una sola pieza más los tirantes.
+M:
+- Polar o tela
+- Tirantes: elástico de encaje, elástico fino o tela
+PAT: Sin márgenes incluidos. {patron12.jpg}
+S:
+- Si usas tela (no polar), añade 3-4 mm arriba y abajo y cose antes esos dobladillos.
+- Marca el centro delantero abajo, para que no quede una pierna más ancha.
+- Dobla derecho con derecho y cose la espalda. Si la tela es rígida, deja arriba una abertura en V, doblando las puntas hacia dentro.
+- Dale la vuelta, haz coincidir la marca delantera con la costura trasera y da unas puntadas verticales de 4 mm (entrepierna).
+- Fija los tirantes: aquí, el centro del elástico en el peto y los extremos atrás. {patron13.jpg}
+G: {patron14.jpg}
+C:
+- Tirante de tela: largo deseado + 1 cm, y ancho × 4. Dobla por la mitad revés con revés, mete los bordes largos hacia el pliegue y cose las cuatro capas a 1 mm. Haz los dos a la vez cortando el doble de largo.
+
+@@ invierno-rosa
+T: Chaqueta, gorro y bufanda de polar
+F: ensemble veste, bonnet pour lapinou et écharpe en polaire
+A: MamieMinette
+N: 2
+Q: Bebé conejo
+K: Polar
+E: 32
+P: 19883
+M:
+- Polar, hilo
+PAT: Patrón de revista japonesa. {tuto_t13.jpg}
+S:
+## Chaqueta
+- Corta una sola pieza sobre la tela doblada.
+- Dobla los delanteros sobre la espalda, haz coincidir las marcas y cose bajo los brazos.
+- Opcional: punto de festón en los bordes. {tuto_t14.jpg} {tuto_t15.jpg}
+## Bufanda
+- Corta un rectángulo de 1,5 × 10,5 cm y haz tres cortecitos en cada extremo como flecos. {tuto_t16.jpg}
+## Gorro
+- Corta un rectángulo de 3,5 × 7,5 cm. Cose atrás a 2 mm, centra esa costura y cose la parte de arriba (queda en T). Dale la vuelta. {tuto_t17.jpg}
+C:
+- Bufanda más grande: 2 × 13,5 cm.
+- La chaqueta queda muy abierta; por eso se completa con la bufanda.
+
+@@ pelele
+T: Pelele para bebé sentado
+F: barboteuse pour bébé assis
+A: MamieMinette
+N: 1
+Q: Bebés sentados
+K: Tela que no se deshilache
+E: 35
+P: 20632 20633 20634
+M:
+- Tela “mágica” (terciopelo sintético raso, polar, fieltro)
+- 16 cm de cinta de pocos mm
+- Un adorno: perla, botón, encaje o lacito
+S:
+- Calca el patrón, préndelo y corta. {tuto_b18.jpg}
+- Dobla la cinta por la mitad, desplaza un poco un extremo para formar una V y fija el pliegue. {tuto_b19.jpg}
+- Cose la base de la V detrás del peto y adorna por delante. {tuto_b20.jpg}
+- Cómo vestirlo: {tuto_b21.jpg} {tuto_b22.jpg} {tuto_b23.jpg} {tuto_b24.jpg} {tuto_b25.jpg}
+C:
+- A las niñas sentadas también les sienta bien el vestido de elástico.
+
+@@ fieltro-articulados
+T: Vestido cereza, jersey con pez y pantalón
+F: vêtements en feutrine: pantalon, haut, robe pour bébés articulés
+A: MamieMinette
+N: 2
+Q: Bebés articulados (gemelos Tailbury)
+K: Fieltro
+E: 36
+P: 22756 22761 22803 22804
+M:
+- Fieltro; fieltro verde y rojo, perlas rojas, hilo verde
+- Corchetes de presión y un trocito de elástico
+PAT: De la revista japonesa nº 9, con las sisas algo acortadas. {tutos_10.jpg}
+S:
+## Vestido cereza
+- Las piezas son tan pequeñas que es mejor dibujar el contorno (lápiz o lápiz blanco) que prenderlas. {tutos_11.jpg}
+- Decora antes de montar: hojas pegadas, dos perlas como cerezas y los rabitos bordados. {tutos_12.jpg} {tutos_13.jpg} {tutos_14.jpg}
+- Cose los dos costados a 3-4 mm. {tutos_15.jpg}
+- Cose el corchete arriba de la abertura de la espalda. {tutos_16.jpg} {tutos_17.jpg} {tutos_18.jpg}
+## Jersey con pez
+- Se hace igual que el vestido, con un pez de fieltro en el delantero. {tutos_19.jpg}
+## Pantalón
+- Dibuja el patrón sobre el fieltro y corta. {tutos_20.jpg}
+- Superpón las dos puntas laterales (estrella) y baja sobre ellas la del centro (corazón). {tutos_21.jpg}
+- Cose tomando las tres capas (o primero dos y luego la tercera: queda mejor). {tutos_22.jpg}
+- Fija un trocito de elástico arriba de la abertura trasera. {tutos_23.jpg} {tutos_24.jpg}
+G: {tutos_25.jpg}
+C:
+- Para el ojo del pez: un mini botón amarillo cosido con hilo negro.
+
+@@ falda-peto-capa
+T: Falda con peto y falsa capa
+F: jupe à bavette et haut fausse cape en feutrine
+A: MamieMinette
+N: 1
+Q: Bebés (versión niña y niño)
+K: Fieltro y cola textil
+E: 37
+P: 22847 22848
+M:
+- Fieltro, cola textil, cintas y lazos para el borde
+- Corchetes de presión
+S:
+- Dibuja las piezas sobre la tela doblada (algunas van sobre el doblez) y córtalas. {tutos_26.jpg}
+- Pega las cenefas y el lazo. {tutos_27.jpg}
+- Cose los corchetes arriba de las aberturas traseras de las dos prendas. {tutos_28.jpg} {tutos_29.jpg}
+G: {tutos_30.jpg} {tutos_31.jpg}
+C:
+- A la falda se le pueden añadir tirantes de cinta elástica.
+- Para niño: el otro modelo de falsa capa, el pantalón del tutorial anterior y dos botoncitos delante.
+- La boina con margarita se hace como la “Boina de fieltro” (capítulo de accesorios).

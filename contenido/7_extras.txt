@@ -1,0 +1,122 @@
+@@ delantal
+T: Delantal de fiesta
+F: tablier pour les fêtes
+A: MamieMinette
+N: 3
+Q: Mamás y abuelas
+K: Bordado inglés y cintas
+P: 20879 20881 20883 20884
+I: Sin medidas fijas: adáptalas probando sobre el personaje.
+M:
+- Dos trozos de bordado inglés, cinta ancha y cinta fina, elástico fino, hilo, adornos
+S:
+- Prepara el material. {tuto_t10.jpg}
+- Peto: el trozo pequeño mide 2 veces el pecho + 1 cm. Ciérralo en anillo (0,5 cm), dale la vuelta con la costura atrás y cierra arriba atrapando las puntas del elástico. {tuto_t11.jpg} {tuto_t12.jpg} {tuto_t16.jpg}
+- Cinturilla: entre dos trozos de cinta (derecho con derecho) pon las dos cintas finas y cose los lados. Debe ser 1-2 mm más ancha que el peto. Dale la vuelta. {tuto_t13.jpg} {tuto_t14.jpg} {tuto_t15.jpg}
+- Falda: sobrehíla y cose un dobladillo a cada lado y frunce el borde sin bordar al ancho de la cinturilla. {tuto_t17.jpg} {tuto_t18.jpg}
+- Mete el peto por arriba de la cinturilla y la falda por abajo, y cierra cosiendo todas las capas. {tuto_t19.jpg}
+G: {tuto_t20.jpg} {tuto_t21.jpg}
+
+@@ sombreros-caballero
+T: Tricornio, bicornio y sombrero con pluma
+F: chapeaux masculins en feutrine
+A: MamieMinette
+N: 2
+Q: Papás y niños
+K: Fieltro
+P: 25375
+M:
+- Fieltro, cartulina, una pluma o limpiapipas
+PAT: De la revista japonesa nº 6. La pieza central azul es la misma en los tres. {zazou_14.jpg}
+S:
+- Sigue los esquemas japoneses, fijándote en dónde va la pieza central y cómo se dobla: tricornio (azul), bicornio (verde) y de pluma (marrón). {zazou_15.jpg} {zazou_16.jpg} {zazou_17.jpg}
+- Recorta las piezas. {zazou_18.jpg}
+- Montaje del tricornio. {zazou_19.jpg} {zazou_20.jpg} {zazou_21.jpg}
+G: {zazou_22.jpg} {zazou_23.jpg} {zazou_24.jpg} {zazou_25.jpg}
+
+@@ fantasma
+T: Disfraz de fantasma
+F: déguisement de fantôme
+A: MamieMinette
+N: 1
+Q: Niños conejo (adaptable)
+K: Fieltro
+P: 19627 19628
+M:
+- Fieltro blanco blando y negro, cola
+S:
+- Corta dos rectángulos blancos de 9,5 (alto) × 8 cm (ancho).
+- Juntos, dóblalos a lo largo y redondea las esquinas de arriba.
+- Pon una pieza sobre el muñeco y marca a lápiz la cara y las manos.
+- Recorta el hueco de la cara (sin la frente, así cabe mejor la cara del fantasma) y dos ranuras para las manos.
+- Cose las dos piezas alrededor a 3-4 mm, menos la base.
+- Dale la vuelta y pega ojos y boca negros encima del hueco.
+- Dentea el bajo. {tuto_f10.jpg}
+
+@@ cojin-silla
+T: Cojín para silla
+F: coussin de chaise
+A: MamieMinette
+N: 2
+Q: Sillas de la casa
+K: Tela y polar
+P: 25073 25075 25076 25077
+M:
+- Cartulina, tela, polar para el relleno, hilo de hilvanar, alfileres
+- Dos cintas de unos 20 cm
+S:
+- Mide el asiento y haz el patrón en cartulina. Dobla la tela derecho con derecho, pon un lado sobre el doblez y dibuja el contorno; prende y corta a 7 mm. Corta el relleno al tamaño justo del patrón. {tuto_c25.jpg}
+- Cose un lado a pespunte desde el doblez. {tuto_c26.jpg}
+- Truco: hilvana el relleno sobre una sola capa de la funda, sin nudo en el hilo. {tuto_c27.jpg}
+- Cose el otro lado. {tuto_c28.jpg}
+- Dale la vuelta y mete los bordes de la abertura. {tuto_c29.jpg}
+- Dobla una cinta, métela en una esquina y cósela. {tuto_c30.jpg}
+- Cierra a sobrehilado y, a 1 cm del final, pon la otra cinta. {tuto_c31.jpg} {tuto_c32.jpg}
+- Tira del hilván para sacarlo. {tuto_c33.jpg}
+
+@@ patito
+T: Ropa para patitos
+F: vêtements pour caneton
+A: MamieMinette
+N: 2
+Q: Bebés pato (con las alas pegadas al cuerpo)
+K: Fieltro, polar y pasamanería
+P: 22353
+M:
+- Trocito de tela, piquillo ligeramente elástico, encaje
+S:
+- Babero sin cintas: ribetea un semióvalo con piquillo elástico y fíjalo por detrás. Se pone por la cabeza. {vateme15.jpg} {vateme11.jpg}
+- Capa: reduce el patrón de la capa con capucha y monta igual, con encaje en la capucha. {vateme12.jpg} {vateme13.jpg} {vateme14.jpg}
+
+@@ botitas
+T: Botitas “moon boots”
+F: chaussons moonboot
+A: MamieMinette (idea de Zazou)
+N: 3
+Q: Abuelas
+K: Punto (agujas nº 2)
+P: 30912
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+S:
+- Monta 18 puntos y teje 5 vueltas en jersey.
+- En la 6ª cierra los 7 primeros y los 7 últimos puntos.
+- Con los 4 centrales teje 13 vueltas en bobo y cierra en la 14ª.
+- Junta los tres lados A (el de punto bobo debajo) y cóselos; luego los dos lados B y los dos C. Las costuras van por el derecho.
+- Teje la segunda igual, superponiendo los lados A en simetría. {zazou_11.jpg}
+
+@@ vestido-calabaza
+T: Vestido calabaza de Halloween
+F: robe courge
+A: MamieMinette
+N: 3
+Q: Adultas
+K: Punto en hilo de algodón (agujas nº 2)
+P: 34915 34926
+M:
+- Hilo de algodón fino, agujas nº 2
+S:
+- Parte del “Vestido de punto”, pero monta solo 36 puntos y teje 4 vueltas en elástico 2×2.
+- Sigue en jersey repartiendo 12 aumentos en la primera vuelta y continúa como el vestido, añadiendo alguna vuelta para que quede abombado.
+- En vez de velcro, cierra la espalda con un cordón cruzado como un corsé. {robe_c10.jpg} {robe_c11.jpg} {robe_c12.jpg}
+G: {robe_c13.jpg} {robe_c14.jpg}

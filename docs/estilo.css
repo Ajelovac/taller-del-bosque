@@ -1,0 +1,134 @@
+:root { --papel: #fbf6ec; --tinta: #43352c; --suave: #7a685b; --color: #b85c6b; --fondo: #f6dfe0; }
+.c1 { --color: #a84d5d; --fondo: #f6dfe0; }
+.c2 { --color: #456d8c; --fondo: #dde9f1; }
+.c3 { --color: #765997; --fondo: #e9e0f1; }
+.c4 { --color: #a04438; --fondo: #f4ddd6; }
+.c5 { --color: #84621c; --fondo: #f5e8c8; }
+.c6 { --color: #477043; --fondo: #deebd8; }
+.c7 { --color: #336d68; --fondo: #d8ebe7; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; color-scheme: light; }
+body { margin: 0 auto; max-width: 820px; background: var(--papel); color: var(--tinta);
+       padding: 0 max(16px, env(safe-area-inset-right)) calc(30px + env(safe-area-inset-bottom))
+                max(16px, env(safe-area-inset-left));
+       font: 17px/1.6 Georgia, "DejaVu Serif", serif; overflow-wrap: break-word; }
+h1, h2, h3, h4 { font-family: "Playfair Display", Georgia, serif; line-height: 1.2; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+figure { margin: 0; }
+[hidden] { display: none !important; }
+
+/* Cover and home */
+.portada { display: flex; flex-direction: column; align-items: center; text-align: center;
+           padding-top: calc(24px + env(safe-area-inset-top)); }
+.portada h1 { font-size: clamp(2rem, 9vw, 3.2rem); margin: .2em 0; color: var(--color); }
+.portada .sobre { letter-spacing: .2em; text-transform: uppercase; font-size: .8rem; color: var(--suave); margin: 0; }
+.portada img { width: min(260px, 70vw); border: 8px solid #fff; border-radius: 18px;
+               box-shadow: 0 6px 22px #43352c33; transform: rotate(-1.5deg); }
+.dedicatoria { font: italic 1.8rem "Playfair Display", Georgia, serif; color: var(--color); margin: .8em 0 .4em; }
+.centrado { text-align: center; }
+.boton { display: inline-block; min-height: 44px; padding: 9px 22px; border: 2px solid var(--color);
+         border-radius: 30px; background: #fff; color: var(--color); font: inherit; text-decoration: none; cursor: pointer; }
+.boton:disabled { opacity: .5; }
+#buscar { display: block; width: 100%; min-height: 48px; margin: 10px 0 18px; padding: 8px 16px;
+          border: 2px solid #d9c9bb; border-radius: 30px; background: #fff; color: inherit; font: inherit; -webkit-appearance: none; }
+.offline { margin-top: 30px; padding: 4px 18px 8px; border: 2px dashed var(--color); border-radius: 16px; text-align: center; }
+
+/* Table of contents */
+.toc { margin-bottom: 10px; }
+.toc summary, .toc h3 { background: var(--fondo); color: var(--color); border-radius: 10px; padding: 11px 14px; font-weight: bold; }
+.toc summary { cursor: pointer; min-height: 48px; }
+.toc summary small { float: right; font-weight: normal; }
+.toc h3 a, .toc li a { text-decoration: none; }
+.toc ul { list-style: none; margin: 4px 0; padding: 0 8px; }
+.toc li a { display: flex; align-items: center; justify-content: space-between; gap: 1em;
+            min-height: 46px; padding: 6px 0; border-bottom: 1px dotted #c9b9ac; }
+.toc em { color: var(--suave); font-size: .85em; }
+
+/* Navigation */
+.barra { position: sticky; top: 0; z-index: 2; background: var(--papel); border-bottom: 1px solid #e4d8cc;
+         margin: 0 -16px; padding: env(safe-area-inset-top) 16px 0; }
+.barra a { display: inline-flex; align-items: center; min-height: 48px; text-decoration: none; }
+.paso { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 30px; }
+.paso a { padding: 10px 14px; background: #fff; border-radius: 12px; text-decoration: none; font-size: .9rem; line-height: 1.35; }
+.paso small { display: block; color: var(--suave); }
+.paso .despues { grid-column: 2; text-align: right; }
+
+/* Text pages */
+dt { font-weight: bold; } dd { margin: 0 0 .4em 1.2em; }
+table { border-collapse: collapse; width: 100%; }
+td { border-bottom: 1px dotted var(--suave); padding: 6px 8px; vertical-align: top; }
+
+/* Tutorials */
+.tuto { padding-top: 20px; }
+.tuto header { border-bottom: 3px double var(--color); }
+.tuto h3 { font-size: 1.7rem; color: var(--color); margin: 0; }
+.orig { margin: .2em 0; font-style: italic; color: var(--suave); font-size: .9rem; }
+.ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; font-size: .95rem; }
+.ficha div { display: flex; gap: .5em; } .ficha dt { color: var(--color); } .ficha dd { margin: 0; }
+.nivel { color: var(--color); letter-spacing: 2px; }
+.intro { font-style: italic; }
+h4 { color: var(--color); font-size: 1.2rem; margin: 1.3em 0 .5em; }
+.materiales, aside { background: var(--fondo); border-radius: 14px; padding: 2px 16px; margin: 16px 0; }
+.materiales ul, aside ul { padding-left: 1.1em; }
+.pasos ol { padding-left: 1.5em; }
+.pasos li { margin-bottom: 1em; }
+.pasos li::marker { color: var(--color); font-weight: bold; }
+
+/* Photos */
+.fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px;
+         align-items: start; margin: 8px 0; }
+figure img { width: 100%; border: 4px solid #fff; border-radius: 10px; box-shadow: 0 2px 8px #43352c2e; }
+.fotos figure:only-child { grid-column: 1 / -1; max-width: 440px; }
+main figure img { cursor: zoom-in; }
+.patron { margin: 12px 0; }
+.missing { padding: 30px; border: 2px dashed var(--suave); color: var(--suave); }
+.fuente { font-size: .85rem; color: var(--suave); text-align: right; }
+.creditos { border-top: 3px double var(--color); }
+
+/* Full-screen photo */
+.visor { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+         margin: 0; padding: 0; border: 0; background: #1d1612; }
+.visor div { width: 100%; height: 100%; overflow: auto; display: flex; -webkit-overflow-scrolling: touch; }
+.visor img { margin: auto; width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; }
+.visor img.cerca { width: 260%; max-width: none; max-height: none; flex: none; margin: 0; cursor: zoom-out; }
+.visor button { position: absolute; z-index: 1; top: calc(10px + env(safe-area-inset-top)); right: 12px;
+                width: 48px; height: 48px; border: 0; border-radius: 50%; background: #fffc; color: #000; font-size: 1.3rem; }
+body:has(.visor) { overflow: hidden; }
+
+@media (max-width: 560px) {
+  .fotos { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .fotos figure:only-child { max-width: none; }
+  .ficha { grid-template-columns: 1fr; }
+  .pasos ol { padding-left: 1.3em; }
+}
+
+/* Single-page book for printing / PDF (docs/imprimir.html) */
+.imprimir .solo-web { display: none; }
+.imprimir .preliminar, .imprimir .indice { padding-top: 30px; }
+.imprimir .capitulo { text-align: center; background: var(--fondo); border: 2px dashed var(--color);
+                      border-radius: 24px; margin: 70px 0 30px; padding: 80px 24px; }
+.imprimir .capitulo h2 { font-size: 2.4rem; color: var(--color); margin: .2em 0; }
+.imprimir .fotos { display: flex; flex-wrap: wrap; }
+.imprimir figure img { width: auto; }
+.imprimir .fotos img { max-height: 250px; max-width: min(100%, 330px); }
+.imprimir .patron img { margin: 0 auto; max-height: 700px; }
+
+@page { size: A4; margin: 16mm 15mm 18mm; background: #fbf6ec;
+        @bottom-center { content: counter(page); font: 10pt Georgia, serif; color: #8a776a; } }
+@page :first { @bottom-center { content: none; } }
+@media print {
+  body.imprimir { max-width: none; padding: 0; font-size: 11pt; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .imprimir .portada { min-height: 250mm; justify-content: center; }
+  .imprimir .portada img { width: auto; max-height: 420px; }
+  .imprimir .preliminar, .imprimir .indice, .imprimir .capitulo, .imprimir .tuto { break-before: page; }
+  .imprimir .capitulo { margin-top: 60mm; }
+  .imprimir h3, .imprimir h4, .imprimir header { break-after: avoid; }
+  .imprimir li, .imprimir figure, .imprimir .materiales, .imprimir aside { break-inside: avoid; }
+  .imprimir .fuente { break-before: avoid; }
+  .imprimir .fotos img { max-height: 58mm; max-width: 80mm; }
+  .imprimir .patron img { max-height: 200mm; }
+  .imprimir .toc li a { min-height: 0; padding: 3px 0; }
+  .imprimir .toc li a::after { content: target-counter(attr(href), page); }
+}

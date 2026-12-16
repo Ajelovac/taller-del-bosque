@@ -1,0 +1,281 @@
+@@ sombrero-vaquero
+T: Sombrero de vaquero
+F: chapeau de cowboy en feutrine
+A: MamieMinette
+N: 2
+Q: Orejas pequeñas (ardilla); con orejas grandes, échalo a la espalda
+K: Fieltro rígido
+E: 44
+P: 18952 18955
+M:
+- Fieltro bastante rígido
+- Hilo de bordar y aguja gruesa
+PAT: {patron10.jpg}
+S:
+- Corta las tres piezas (las líneas de puntos van sobre el doblez).
+- Une el fondo con el lateral haciendo coincidir las marcas.
+- Cose la parte de atrás.
+- Cose el ala.
+- Trenza un cordoncito con hilo de bordar y colócalo con la aguja gruesa. {chapea11.jpg}
+C:
+- Cosiendo a 1-2 mm de los bordes las costuras salen bien.
+- Para osos, quizá haya que agrandar el patrón.
+
+@@ cinturon
+T: Cinturón elástico con hebilla
+F: ceinture élastique
+A: MamieMinette
+N: 1
+Q: Cualquiera
+K: Elástico, cuero y cola
+E: 45
+P: 21634
+M:
+- Un poco de elástico, mini hebilla, trocito de cuero
+- Aguja, hilo, tijeras y cola fuerte
+S:
+- Corta el elástico a la medida de la cintura y ciérralo en anillo solapando 3-4 mm; cose firme. {ceintu10.jpg}
+- Corta el cuero del ancho del pasador de la hebilla y mételo en ella, bien centrado.
+- Encola el dorso del cuero y colócalo sobre el elástico, tapando la costura. Aprieta hasta que seque.
+
+@@ gorra-irlandesa
+T: Gorra “irlandesa”
+F: casquette « irlandaise » en feutrine
+A: MamieMinette
+N: 3
+Q: Papás y niños
+K: Fieltro (el original parece de cuero)
+E: 46
+P: 21700 21701
+M:
+- Fieltro, cartulina para plantillas, un botoncito, cola
+PAT: La pieza en forma de “pez” se corta 8 veces. {tuto_c11.jpg}
+S:
+- Haz plantillas en cartulina y corta las 10 piezas. {tuto_c10.jpg} {tuto_c12.jpg}
+- Une por el revés los 8 “peces” uno tras otro, casando las puntas; cierra el octavo con el primero. {tuto_c13.jpg}
+- Superpón las dos piezas de la visera, revés con revés, y pespuntea la curva.
+- Haz un dobladillo de pocos mm en todo el borde de la gorra.
+- Monta la visera como indica el esquema.
+- Forra un botoncito con la misma tela y pégalo arriba. {tuto_c14.jpg} {tuto_c15.jpg}
+
+@@ boina-fieltro
+T: Boina de fieltro para toda la familia
+F: béret en feutrine pour toute la famille
+A: MamieMinette
+N: 1
+Q: Adultos, niños y bebés
+K: Fieltro
+E: 47
+P: 22647 22648 22699
+M:
+- Compás, tijeras, fieltro, hilo y aguja
+S:
+- Corta dos círculos de 6 cm de diámetro.
+- En el centro de uno, recorta un círculo de 2,4 cm. {tuto_b10.jpg}
+- Superponlos derecho con derecho. {tuto_b11.jpg}
+- Cose todo alrededor a pespunte pequeño, a 2 mm del borde. {tuto_b12.jpg} {tuto_b13.jpg}
+- Dale la vuelta. ¡Terminada! {tuto_b14.jpg}
+G: {tuto_b15.jpg} {tuto_b16.jpg} {tuto_b17.jpg} {famill10.jpg}
+C:
+- Niño: círculos de 4,8 cm y hueco de 1,8 cm. Bebé: 3,6 cm y hueco de 1,2 cm.
+- No hagas el hueco demasiado grande: se agranda al dar la vuelta.
+- Rabito: corta una tira de 2-3 × 12 mm, perfora el centro de arriba con el compás, sácala desde dentro y pégala por el interior.
+
+@@ charlotte
+T: Cofia (charlotte) para coneja
+F: charlotte pour lapine
+A: MamieMinette
+N: 2
+Q: Conejas (sin ojales, muchos personajes)
+K: Tela e hilo elástico
+E: 48
+P: 23249 23252 23255
+M:
+- Tela, compás, hilo elástico, aguja gruesa
+S:
+- Traza tres círculos concéntricos de 9,2, 8,2 y 6,2 cm de diámetro y corta por el mayor. {tuto_c10.jpg} {tuto_c11.jpg}
+- Orejas: traza un radio del círculo pequeño y una perpendicular a 1,5 cm del centro. Sobre ella marca dos segmentos de 1,1 cm, a 0,6 cm a cada lado del radio. Haz ahí dos ojales. {tuto_c12.jpg}
+- Hilvana el dobladillo doblando por el segundo círculo. {tuto_c13.jpg}
+- Pespuntea (el triple zigzag sobrehíla a la vez). {tuto_c14.jpg}
+- Pasa un hilo elástico por el círculo pequeño, empezando en el centro de atrás; deja 8 cm fuera y sal a 3 mm del inicio. {tuto_c15.jpg}
+- Tira, anuda y reparte los frunces. {tuto_c16.jpg}
+G: {tuto_c17.jpg} {tuto_c18.jpg}
+C:
+- Para una pata: círculos de 7,2, 6,2 y 4,2 cm.
+
+@@ bufandas
+T: Bufandas de punto
+F: écharpes en tricot
+A: MamieMinette
+N: 1
+Q: Adultos, niños y bebés
+K: Punto (agujas nº 2)
+E: 49
+P: 11039 11044
+M:
+- Restos de lana, agujas nº 2
+S:
+- Adulto: monta 50 puntos; niño: 44. Teje unas 6 vueltas en el punto que quieras (bobo, jersey, arroz, trigo, damero 2/2…). {acharp11.jpg}
+- Bebé: 25 puntos y 3 vueltas. {rayon_10.jpg}
+C:
+- Para no anudar la bufanda del bebé, ata una hebra de un lado a otro de un extremo y mete por ahí el otro.
+
+@@ gorros
+T: Gorros de punto para todos
+F: bonnets en tricot pour tous
+A: MamieMinette
+N: 2
+Q: Adultos, niños, bebés y el oso gris
+K: Punto (agujas nº 2)
+E: 50
+P: 11040 11041 11044
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+S:
+## Gorro de un pompón {bonnet10.jpg}
+- Adulto: monta 35 puntos y teje 3 cm en elástico 1×1.
+- En las últimas vueltas teje los puntos de 3 en 3 (de 3, 2 o 1 al final de vuelta) hasta que quede uno.
+- Remata, cose atrás, dale la vuelta y fija el pompón.
+- Niño: 32 puntos y 2 cm antes de disminuir.
+## Gorro de dos pompones {bonnet11.jpg}
+- Adulto: 35 puntos, unos 3 cm en elástico 1×1 y cierra de una vez.
+- Lleva los dos extremos hacia el centro (costura atrás), cose las dos costuras en forma de T, dale la vuelta y pon los pompones.
+- Niño: 32 puntos y unos 2,3 cm.
+- Gorrito del oso gris: la misma labor doblada en dos y cosida en L, puesta con una punta delante y otra detrás.
+## Bebé
+- Monta 17 puntos y teje en elástico 1×1 unos 2 cm (3 si es un conejo).
+## Cómo hacer pompones diminutos
+- Enrolla la lana en el índice (cuantas más vueltas, más tupido), pasa una hebra por las lazadas, haz un doble nudo muy fuerte, fija con las dos puntas de la hebra por separado, anúdalas y corta a pocos mm del nudo.
+C:
+- Para un conejo, añade 1 cm de altura.
+
+@@ fundas-orejas
+T: “Calcetines” para las orejas
+F: chaussettes d'oreilles en tricot
+A: MamieMinette (idea de Laly)
+N: 1
+Q: Conejos
+K: Punto jersey
+E: 51
+P: 11349
+M:
+- Lana de bebé, agujas (hacia el nº 3), aguja lanera
+S:
+- Monta 8 puntos y teje unas 9 vueltas, según el tamaño de las orejas. {chauss10.jpg}
+- Vuelta siguiente: teje de 2 en 2 y pasa la hebra por los 4 puntos restantes, apretando.
+- Cierra con una costura, esconde las hebras y teje la segunda igual.
+- Decora con lazos o pompones.
+
+@@ boina-punto
+T: Boina de punto
+F: béret en tricot
+A: MamieMinette
+N: 3
+Q: Ovejas y cabezas grandes adultas
+K: Punto (agujas nº 2)
+E: 52
+P: 19917 19998 20018
+I: Las boinas de Wendy y Barbara Dale.
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+S:
+## Boina lisa {baret_10.jpg}
+- Monta 30 puntos y teje 4 vueltas en punto bobo.
+- Vuelta 5 (derecho): teje 3 veces cada punto (90 puntos).
+- Sigue en jersey empezando por una vuelta del revés.
+- Vuelta 9: disminuciones dobles (*desliza 1, 2 juntos, pasa el deslizado por encima*): 30 puntos.
+- Vuelta 10 del revés. Vuelta 11: de 2 en 2. Vuelta 12 del revés (15 puntos). Vuelta 13: de 2 en 2 salvo el primero. Vuelta 14 del revés (8 puntos). Vuelta 15: de 2 en 2.
+- 4 vueltas de jersey sobre los 4 puntos.
+- Corta dejando más de 20 cm, pasa la hebra por los puntos, cose atrás por el revés y dale la vuelta, sacando la puntita con el ojo de la aguja. {baret_11.jpg}
+## Boina con pompón {barat_10.jpg}
+- Igual, pero empieza con 4 vueltas en elástico 1×1, haz las disminuciones dobles en la vuelta 11 y sigue (vueltas 12 a 17) como arriba: del revés, de 2 en 2, del revés, de 2 en 2 salvo el primero, del revés, de 2 en 2.
+- Quedan 4 puntos: cierra, cose y pon un mini pompón.
+C:
+- Para otras cabezas, monta menos puntos. Funciona mejor en animales de orejas caídas o pequeñas.
+- Idea no probada para conejos: dos ojales verticales dividiendo la labor en 8, 14 y 8 puntos.
+
+@@ boina-capa-bebe
+T: Boina y capa a juego para niña pequeña
+F: béret en tricot avec cape assortie pour bébé
+A: MamieMinette
+N: 3
+Q: Bebés y niñas pequeñas (Emma Dale)
+K: Punto (agujas nº 2)
+E: 53
+P: 20188 20191 20192
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+S:
+## Boina {emma_e12.jpg}
+- Monta 16 puntos y teje 4 vueltas en bobo, haciendo en la 4ª 3 puntos de cada punto (48).
+- Vuelta 5 del derecho, vuelta 6 del revés.
+- Vuelta 7: disminuciones dobles (16 puntos). Vuelta 8 del revés.
+- Vuelta 9: de 2 en 2 (8). Vuelta 10 del revés. Vuelta 11: de 2 en 2 (4). Vuelta 12: del revés de 2 en 2 (2).
+- Sigue un par de vueltas en jersey, pasa la hebra (15 cm) por los 2 puntos y cose atrás por el derecho con puntadas invisibles.
+## Capa {emma_e13.jpg}
+- Monta 18 puntos y teje 2 vueltas en bobo.
+- Vuelta 3: 2 del derecho, un aumento en cada uno de los 14 siguientes y 2 normales (32 puntos).
+- Sigue en jersey: por el revés 2 der, 28 rev, 2 der; por el derecho todo del derecho (3 vueltas: revés, derecho, revés).
+- 2 vueltas en bobo y cierra en la siguiente, por el derecho.
+- Para el lazo, pasa hebras de la misma lana por los bordes del cuello con la aguja lanera y anuda cada una a la salida.
+
+@@ gorro-campana
+T: Gorro campana
+F: chapeau cloche en tricot
+A: MamieMinette
+N: 3
+Q: Mamá ardilla, perros de orejas caídas, topos
+K: Punto jersey (agujas nº 2)
+E: 54
+P: 22062
+M:
+- Lana de bebé, agujas nº 2, aguja lanera
+- Un lazo y un botón decorativo
+S:
+- Monta 54 puntos y teje 2 vueltas (empieza del derecho). {ensemb11.jpg}
+- Vuelta 3: *1 punto, 2 juntos* (36 puntos). Vuelta 4 del revés.
+- Vuelta 5: *1 punto, 2 juntos* (24 puntos).
+- 5 vueltas de jersey.
+- Vuelta 11: *4 puntos, 1 disminución*. Vuelta 12 del revés.
+- Vuelta 13: *3 puntos, 1 disminución*. Vuelta 14 del revés.
+- Vuelta 15: *2 puntos, 1 disminución*. Vuelta 16 del revés.
+- Vuelta 17: *1 punto, 1 disminución*. Vuelta 18 del revés.
+- Corta dejando 15 cm, pasa la hebra por los puntos restantes y cose atrás. Adorna con lazo y botón.
+C:
+- No lleva agujeros para orejas grandes. Hace conjunto con la “Chaqueta larga de dos rectángulos”.
+
+@@ sombrero-ceremonia
+T: Sombrero de ceremonia para señora
+F: chapeau de cérémonie en feutrine pour dame
+A: Florine (completado por MamieMinette)
+N: 2
+Q: Señoras
+K: Fieltro (ni blando ni demasiado rígido)
+E: 55
+P: 349 18389
+M:
+- Fieltro, lazo y adornos
+PAT: Tomado de un antiguo catálogo del club Sylvanian. {dscf2512.jpg} {tuto_c10.jpg}
+S:
+- Corta el ala: 6,5 cm de diámetro, con un hueco central de unos 2,2 cm.
+- Las decoraciones salen de círculos de 1,7 cm.
+- Si quieres copa: corta un reloj de arena en un círculo de 2,6-3 cm (según el abombado), con las escotaduras a la medida de las orejas.
+- Fija la copa delante y detrás lo más cerca posible de los bordes y tapa las costuras con un lazo detrás y un adorno delante.
+
+@@ cofia-pradera
+T: Cofia “La casa de la pradera”
+F: petite maison dans la prairie
+A: MamieMinette
+N: 1
+Q: Niñas y señoras
+K: Tela, o cartulina para quien no cose
+E: 56
+P: 18391
+M:
+- Tela y cinta, o cartulina tipo bristol
+PAT: Versión de tela. {tuto_b11.jpg}
+S:
+- Versión de tela: sigue el patrón y el esquema de arriba.
+- Versión de cartulina, sin coser: {tuto_b12.jpg}
+C:
+- El patrón de cartulina no indica la escala: toma como referencia el de tela.
