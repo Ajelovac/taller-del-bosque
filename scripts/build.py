@@ -273,7 +273,7 @@ def cover():
     return ('<header class="portada"><p class="sobre">Costura y punto en miniatura</p>'
             f"<h1>{TITLE}</h1><p>Tutoriales para vestir a tus Sylvanian</p>"
             f'<figure>{img_tag("img/" + COVER, "")}</figure>'
-            '<p class="dedicatoria">Para Laura</p></header>')
+            '<p class="dedicatoria">Para ❣Laura❣</p></header>')
 
 
 HOME_TOOLS = """<main class="inicio">
@@ -282,7 +282,10 @@ HOME_TOOLS = """<main class="inicio">
 <p id="nada" hidden>No encuentro nada con esas palabras.</p>
 %s
 <section class="toc enlaces" id="enlaces"><h3>Enlaces útiles</h3><ul>
-<li><a href="https://drive.google.com/file/d/12DGu9Ie4xq328NUGsOiXO3bIUy6S93YM/view" target="_blank" rel="noopener noreferrer"><span>Documento en Google Drive ↗</span></a></li>
+<li><a href="https://drive.google.com/file/d/12DGu9Ie4xq328NUGsOiXO3bIUy6S93YM/view" target="_blank" rel="noopener noreferrer"><span>Daisuki Sylvanian Vol.4</span></a></li>
+<li><a href="https://drive.google.com/file/d/1-eBSpd01eQi8aGZO0fmU8RzuBI9L3Z8Y/view" target="_blank" rel="noopener noreferrer"><span>Sewing for Sylvanian</span></a></li>
+<li><a href="https://drive.google.com/drive/folders/1ou5auHAlDAfoL7CJKrSddI5rYb3qxZEv" target="_blank" rel="noopener noreferrer"><span>Sylvanian patterns</span></a></li>
+<li><a href="https://drive.google.com/file/d/1ArfRou2fL-TZXjWWE8MnROjIo-8xIVSg/view" target="_blank" rel="noopener noreferrer"><span>Sylvanian patterns 2</span></a></li>
 </ul></section>
 <section class="offline" id="offline" hidden>
 <h2>Para usarlo sin internet</h2>
