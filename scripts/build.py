@@ -281,6 +281,9 @@ HOME_TOOLS = """<main class="inicio">
 <input type="search" id="buscar" placeholder="Buscar: vestido, papá, punto…" aria-label="Buscar en el libro" autocomplete="off">
 <p id="nada" hidden>No encuentro nada con esas palabras.</p>
 %s
+<section class="toc enlaces" id="enlaces"><h3>Enlaces útiles</h3><ul>
+<li><a href="https://drive.google.com/file/d/12DGu9Ie4xq328NUGsOiXO3bIUy6S93YM/view" target="_blank" rel="noopener noreferrer"><span>Documento en Google Drive ↗</span></a></li>
+</ul></section>
 <section class="offline" id="offline" hidden>
 <h2>Para usarlo sin internet</h2>
 <p>En el iPhone, abre esta página en Safari, pulsa <strong>Compartir</strong> y luego <strong>Añadir a pantalla de inicio</strong>. Abre el libro desde ese icono y pulsa el botón.</p>
